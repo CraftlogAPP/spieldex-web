@@ -55,6 +55,10 @@ Für Bauhof, Hausmeisterdienst, GaLaBau, Kita-Träger und Wohnungswirtschaft.
 - [Google Play](https://play.google.com/store/apps/details?id=com.spieldex.app): Android-App
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
+## Gratis-Werkzeuge
+
+- [Spielplatz-Kontrollprotokoll online ausfüllen](https://spieldex.dexware.app/spielplatz-kontrollprotokoll-online.html): Spielplatz-Kontrollbuch kostenlos online führen: Routine-, operative und Hauptinspektion eintragen, 10 Prüfpunkte, als PDF speichern. Ohne Konto.
+
 ## Ratgeber
 
 - [Spielplatz-Sichtkontrolle: Checkliste (EN 1176-7)](https://spieldex.dexware.app/ratgeber-spielplatz-checkliste.html): Was gehört in die wöchentliche Spielplatz-Sichtkontrolle? 12 Prüfpunkte nach DIN EN 1176-7, Sofortmaßnahmen bei Gefahr und Einträge fürs Kontrollbuch.
