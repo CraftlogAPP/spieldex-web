@@ -36,7 +36,7 @@ Für Bauhof, Hausmeisterdienst, GaLaBau, Kita-Träger und Wohnungswirtschaft.
 
 ## Kurz beantwortet
 
-- Ist die Spielplatzkontrolle Pflicht? Ein Gesetz, das sie wörtlich anordnet, gibt es nicht. Sie folgt aus der Verkehrssicherungspflicht, in Deutschland aus § 823 BGB. DIN EN 1176-7 gilt als anerkannte Regel der Technik: Wer sich daran hält, erfüllt seine Sorgfaltspflicht im Regelfall.
+- Ist die Spielplatzkontrolle Pflicht? Ein Gesetz, das sie wörtlich anordnet, gibt es nicht. Sie folgt aus der Verkehrssicherungspflicht, in Deutschland aus § 823 BGB. DIN EN 1176-7 gilt als anerkannte Regel der Technik: Hält sich der Betreiber daran, spricht das im Regelfall dafür, dass die Sorgfaltspflicht erfüllt ist – eine Garantie ist das nicht; im Einzelfall entscheidet das Gericht.
 - Wie oft muss ein Spielplatz kontrolliert werden? Visuell je nach Nutzung bis täglich oder wöchentlich, operativ alle 1 bis 3 Monate, die Hauptinspektion mindestens einmal im Jahr. Die genauen Abstände stehen im Inspektionsplan des Betreibers.
 - Wer darf Spielplätze kontrollieren? Den Rundgang und die operative Kontrolle übernehmen meist eingewiesene Leute des Betreibers, etwa vom Bauhof oder Hausmeisterdienst. Die Hauptinspektion gehört in die Hand einer sachkundigen Person, in Deutschland häufig ein qualifizierter Spielplatzprüfer nach DIN 79161.
 - Was sollte eine Software für die Spielplatzprüfung können? Alle drei Inspektionsarten kennen, Mängel einem bestimmten Spielgerät zuordnen und ein Kontrollbuch liefern, das sich vorlegen lässt. SpielDex macht das am Handy, ein Spielplatz bleibt dauerhaft kostenlos.
