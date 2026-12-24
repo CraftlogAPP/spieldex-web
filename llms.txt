@@ -43,6 +43,7 @@ Für Bauhof, Hausmeisterdienst, GaLaBau, Kita-Träger und Wohnungswirtschaft.
 - Was gehört ins Kontrollbuch eines Spielplatzes? Je Kontrolle Datum, Spielplatz, Kontrollart, wer geprüft hat und das Ergebnis, dazu Mängel mit Foto und Maßnahme, auch „ohne Befund“. Außerdem, was wann gesperrt wurde und wer den Mangel behoben und das Gerät wieder freigegeben hat.
 - Muss ich ein Spielgerät bei einem Mangel sperren? Bei akuter Verletzungsgefahr ja: sofort sperren oder abbauen und den Zugang verhindern, dann beheben lassen. Geringe Mängel werden notiert und bei der nächsten Wartung erledigt.
 - Gibt es SpielDex auch am PC? Ja — im Dexware-Dashboard siehst du Spielplätze, Kontrollen, Mängel und Kontrollbücher im Browser.
+- In welchen Sprachen gibt es SpielDex? In 14 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch. Jeder im Team stellt sie an seinem Handy unter „Mehr“ → „Sprache“ ein. Der Prüfbericht bleibt bei einem Betrieb in Deutschland auf Deutsch, auch wenn ein Prüfer die App auf Polnisch benutzt. Was du selbst einträgst, übersetzt die App nicht.
 - Alle Antworten: https://spieldex.dexware.app/#faq
 
 ## Seiten
