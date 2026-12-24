@@ -1,15 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>SpielDex</title>
-<meta name="robots" content="noindex, follow" />
-<link rel="canonical" href="https://spieldex.dexware.app/" />
-<meta http-equiv="refresh" content="0; url=/" />
-<style>body { background: #0b1517; color: #f6f5f7; font-family: system-ui, sans-serif; padding: 48px 24px; } a { color: #f0a297; }</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Playground inspection based on EN 1176-7 | SpielDex</title>
+  <meta name="description" content="Playground inspection based on EN 1176-7: checklist, defects, PDF logbook. Free: 1 playground with inspections, photos and PDF (with a small note)." />
+  <meta name="theme-color" content="#0b1517" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="canonical" href="https://spieldex.dexware.app/en/" />
+  <link rel="alternate" hreflang="de" href="https://spieldex.dexware.app/" />
+  <link rel="alternate" hreflang="en" href="https://spieldex.dexware.app/en/" />
+  <link rel="alternate" hreflang="fr" href="https://spieldex.dexware.app/fr/" />
+  <link rel="alternate" hreflang="it" href="https://spieldex.dexware.app/it/" />
+  <link rel="alternate" hreflang="nl" href="https://spieldex.dexware.app/nl/" />
+  <link rel="alternate" hreflang="pl" href="https://spieldex.dexware.app/pl/" />
+  <link rel="alternate" hreflang="cs" href="https://spieldex.dexware.app/cs/" />
+  <link rel="alternate" hreflang="hu" href="https://spieldex.dexware.app/hu/" />
+  <link rel="alternate" hreflang="ro" href="https://spieldex.dexware.app/ro/" />
+  <link rel="alternate" hreflang="bg" href="https://spieldex.dexware.app/bg/" />
+  <link rel="alternate" hreflang="fi" href="https://spieldex.dexware.app/fi/" />
+  <link rel="alternate" hreflang="sv" href="https://spieldex.dexware.app/sv/" />
+  <link rel="alternate" hreflang="nb" href="https://spieldex.dexware.app/nb/" />
+  <link rel="alternate" hreflang="da" href="https://spieldex.dexware.app/da/" />
+  <link rel="alternate" hreflang="x-default" href="https://spieldex.dexware.app/en/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SpielDex" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:title" content="SpielDex Playground Inspection" />
+  <meta property="og:description" content="Playground inspection based on EN 1176-7: checklist, defects, PDF logbook. Free: 1 playground with inspections, photos and PDF (with a small note)." />
+  <meta property="og:url" content="https://spieldex.dexware.app/en/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://spieldex.dexware.app/en/#webpage","url":"https://spieldex.dexware.app/en/","name":"SpielDex Playground Inspection","description":"Playground inspection based on EN 1176-7: checklist, defects, PDF logbook. Free: 1 playground with inspections, photos and PDF (with a small note).","inLanguage":"en","isPartOf":{"@type":"WebSite","url":"https://spieldex.dexware.app/","name":"SpielDex"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"FAQPage","@id":"https://spieldex.dexware.app/en/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does SpielDex work without a connection?","acceptedAnswer":{"@type":"Answer","text":"Yes. Inspections, photos and defects stay on your phone and are sent as soon as you are back online."}},{"@type":"Question","name":"Why am I not getting a reminder?","acceptedAnswer":{"@type":"Answer","text":"Open “More” → “Reminders” in the app and check that the reminder is on. Your phone must also allow notifications for SpielDex. Under “Notifications” you can send yourself a test."}},{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"In a data centre in the EU (Frankfurt). Until it has been sent, an inspection stays on your phone."}},{"@type":"Question","name":"Does SpielDex replace an inspection by an approved body?","acceptedAnswer":{"@type":"Answer","text":"No. SpielDex records your own checks. Where the rules require an inspection by an approved body, you still need it. Judging the equipment on site is up to a competent person."}},{"@type":"Question","name":"How do I cancel Pro?","acceptedAnswer":{"@type":"Answer","text":"If you bought Pro in the app, go to “More” → “Manage subscription”. If you bought it in the browser, use the page “Cancel contracts here”."}},{"@type":"Question","name":"Which languages is SpielDex available in?","acceptedAnswer":{"@type":"Answer","text":"In 14 languages: German, English, French, Italian, Dutch, Polish, Czech, Hungarian, Romanian, Bulgarian, Finnish, Swedish, Norwegian and Danish. Everyone in the team sets their own language on their phone under “More” → “Language”. For a business in Germany, the inspection report stays in German, even if the person inspecting uses the app in Polish. The app does not translate what you enter yourself."}}]}]}</script>
+  <link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face{font-family:'Inter';src:url('/assets/inter-latin-var.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+    :root{--accent:#EA5A47;--knopf:#c74d3c;--auf:#ffffff;--bg:#0b1517;--soft:#0f1c1f;--surface:#14262a;--border:rgba(255,255,255,.085);--ink:#f6f5f7;--muted:#aab2bd;--link:#f0a297;--wrap:1040px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);font:400 16px/1.6 'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+    .top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+    .top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:18px;letter-spacing:-.02em}
+    .brand:hover{text-decoration:none}
+    .brand img{border-radius:8px}
+    .brand .wm span{color:var(--link)}
+    .top .btn{margin-left:auto}
+    .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:14px;font-weight:600;font-size:15.5px;background:var(--knopf);color:var(--auf)}
+    .btn:hover{text-decoration:none;filter:brightness(1.08)}
+    .btn.sm{height:44px;padding:0 16px;font-size:14px;border-radius:12px}
+    .btn svg{width:15px;height:15px;fill:currentColor}
+    .hero .wrap{padding-top:56px;padding-bottom:52px}
+    .kicker{display:block;font-size:14px;font-weight:600;color:var(--link);margin-bottom:14px}
+    h1{font-size:clamp(30px,4.4vw,48px);line-height:1.12;font-weight:700;letter-spacing:-.025em;max-width:820px;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
+    .sub{margin-top:18px;font-size:18px;color:var(--muted);max-width:720px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    section{padding:56px 0}
+    section.soft{background:var(--soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    h2{font-size:clamp(23px,3vw,32px);line-height:1.2;font-weight:650;letter-spacing:-.02em;max-width:780px;overflow-wrap:anywhere}
+    .lead{margin-top:12px;font-size:17px;color:var(--muted);max-width:760px}
+    .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:16px;margin-top:26px}
+    .karte{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px}
+    .karte h3{font-size:16.5px;font-weight:650;line-height:1.35;margin-bottom:6px;overflow-wrap:anywhere}
+    .karte h3 span{margin-right:8px}
+    .karte :is(p,ul){font-size:15px;color:var(--muted)}
+    .karte ul{padding-left:20px;margin:2px 0 8px}
+    .faq{margin-top:22px;max-width:860px;display:grid;gap:10px}
+    .faq details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 18px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:16px;padding:14px 0}
+    .faq details p{padding-bottom:14px;font-size:15px;color:var(--muted)}
+    .note{margin-top:22px;font-size:14px;color:var(--muted);max-width:860px}
+    footer{border-top:1px solid var(--border);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;justify-content:space-between}
+    footer nav{display:flex;flex-wrap:wrap;gap:0 20px}
+    footer nav :is(a,span){padding:8px 0}
+    footer a{color:var(--muted)}
+    footer a:hover{color:var(--ink)}
+    footer .langs{flex-basis:100%;gap:0 16px;padding-top:14px;border-top:1px solid var(--border)}
+    footer .langs span{color:var(--ink)}
+  </style>
 </head>
 <body>
-<p>Open the German version: <a href="/">https://spieldex.dexware.app/</a></p>
+  <header class="top"><div class="wrap"><a class="brand" href="/en/" aria-label="SpielDex"><img src="/assets/apps/spieldex.webp" alt="" width="32" height="32" /><span class="wm">Spiel<span>Dex</span></span></a><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.spieldex.app&amp;hl=en&amp;referrer=utm_source%3Dspieldex-landing%26utm_medium%3Dweb%26utm_campaign%3Den-leiste" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div></header>
+
+  <main>
+    <div class="hero"><div class="wrap">
+      <span class="kicker">SpielDex</span>
+      <h1>Playground inspection based on EN 1176-7</h1>
+      <p class="sub">Document playground inspections on your phone: SpielDex guides you through the checks based on EN 1176-7, keeps every defect with its equipment and creates the playground logbook as a PDF.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.spieldex.app&amp;hl=en&amp;referrer=utm_source%3Dspieldex-landing%26utm_medium%3Dweb%26utm_campaign%3Den-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+      <p class="note">SpielDex is currently made for businesses in Germany, Austria and Switzerland.</p>
+    </div></div>
+
+    <section id="features" class="soft"><div class="wrap">
+      <h2>What SpielDex does</h2>
+      <div class="karten"><div class="karte"><h3><span aria-hidden="true">🛝</span>Playgrounds and equipment</h3><p>Add your playgrounds with address and operator, then the equipment: swing, slide, climbing frame, seesaw, spring rocker, roundabout, zip line, sandpit. With photo, manufacturer and year if you like.</p></div><div class="karte"><h3><span aria-hidden="true">✅</span>Three inspection levels</h3><ul><li>Routine visual inspection – usually every week</li><li>Operational inspection – usually every 1 to 3 months</li><li>Annual main inspection</li></ul><p>Ten checkpoints, from broken glass and impact-absorbing surfaces to foundations, sharp edges and gates: tap OK, defect or not applicable. If everything is fine, one button is enough. Date, time and a GPS stamp are recorded automatically – the location only when you start and save, no continuous tracking.</p></div><div class="karte"><h3><span aria-hidden="true">⚠️</span>Defects with photo</h3><p>Low, medium or danger: record the defect with a photo and link it to the equipment. Closed-off equipment shows up in red right away. After the repair you add a note and a photo – both stay in the logbook.</p></div><div class="karte"><h3><span aria-hidden="true">📄</span>Playground logbook as a PDF</h3><p>Per playground, for the current month or the full history: all inspections, defects and repairs, the equipment list and the next due dates. For the operator, the municipality or the insurer. A sample logbook in the app shows you what it looks like.</p></div><div class="karte"><h3><span aria-hidden="true">⏰</span>Due dates at a glance</h3><p>You can see at once which playground is due. With Pro, SpielDex reminds you 14 days ahead and on the day itself – and every Monday of the weekly check, if you wish.</p></div><div class="karte"><h3><span aria-hidden="true">🔒</span>Saved inspections stay as they are</h3><p>Saved inspections can no longer be changed. Each one gets the server time on arrival and a verification code. Corrections only as a cancellation with a reason – the entry stays visible.</p></div><div class="karte"><h3><span aria-hidden="true">📶</span>No signal? No problem</h3><p>Inspections, photos and defects stay on the phone and are sent as soon as you are back online.</p></div><div class="karte"><h3><span aria-hidden="true">👥</span>Team by code (Pro)</h3><p>Share a team code – everyone enters it once and inspects for the same business.</p></div><div class="karte"><h3><span aria-hidden="true">🌍</span>Your language</h3><p>The app is available in 14 languages, with dates and numbers as in your country.</p></div></div>
+    </div></section>
+
+    <section id="pro"><div class="wrap">
+      <h2>Free and Pro</h2>
+      <p class="lead">Free: 1 playground with inspections, photos and PDF (with a small note). Pro: unlimited playgrounds, team with up to 20 members, reminders, and the PDF with your own logo and colour and without the note – monthly or yearly. For larger teams there are Team tiers with up to 100 members.</p>
+      <h2 style="margin-top:36px">For whom</h2>
+      <p class="lead">Municipalities and their maintenance depots, housing companies, property managers, kindergartens, schools and clubs.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.spieldex.app&amp;hl=en&amp;referrer=utm_source%3Dspieldex-landing%26utm_medium%3Dweb%26utm_campaign%3Den-abschluss" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></section>
+
+    <section id="faq" class="soft"><div class="wrap">
+      <h2>Questions about SpielDex</h2>
+      <div class="faq"><details><summary>Does SpielDex work without a connection?</summary><p>Yes. Inspections, photos and defects stay on your phone and are sent as soon as you are back online.</p></details><details><summary>Why am I not getting a reminder?</summary><p>Open “More” → “Reminders” in the app and check that the reminder is on. Your phone must also allow notifications for SpielDex. Under “Notifications” you can send yourself a test.</p></details><details><summary>Where is my data stored?</summary><p>In a data centre in the EU (Frankfurt). Until it has been sent, an inspection stays on your phone.</p></details><details><summary>Does SpielDex replace an inspection by an approved body?</summary><p>No. SpielDex records your own checks. Where the rules require an inspection by an approved body, you still need it. Judging the equipment on site is up to a competent person.</p></details><details><summary>How do I cancel Pro?</summary><p>If you bought Pro in the app, go to “More” → “Manage subscription”. If you bought it in the browser, use the page <a href="https://dexware.app/en/kuendigen.html?app=spieldex">“Cancel contracts here”</a>.</p></details><details><summary>Which languages is SpielDex available in?</summary><p>In 14 languages: German, English, French, Italian, Dutch, Polish, Czech, Hungarian, Romanian, Bulgarian, Finnish, Swedish, Norwegian and Danish. Everyone in the team sets their own language on their phone under “More” → “Language”. For a business in Germany, the inspection report stays in German, even if the person inspecting uses the app in Polish. The app does not translate what you enter yourself.</p></details></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap">
+      <h2>Contact and support</h2>
+      <p class="lead">Alexander Pfalz, sole proprietorship<br />Hofsatz 29<br />7082 Donnerskirchen<br />Austria</p>
+      <p class="lead">Questions? <a href="mailto:support@dexware.app?subject=SpielDex">support@dexware.app</a></p>
+      <p class="note">Note: SpielDex is a documentation tool by Dexware – not a government app, not affiliated with any authority or standards body, and no legal advice. SpielDex records your own checks; it does not replace an inspection by an approved body where the rules require one. Judging the equipment on site is up to a competent person; local rules and the manufacturer’s instructions apply. Your data is stored in the EU.</p>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap">
+    <div><a class="brand" href="/en/" aria-label="SpielDex"><img src="/assets/apps/spieldex.webp" alt="" width="32" height="32" loading="lazy" /><span class="wm">Spiel<span>Dex</span></span></a><p style="margin-top:10px">© 2026 SpielDex · <a href="https://dexware.app/">Dexware</a></p></div>
+    <nav aria-label="Legal"><a href="/en/privacy.html">Privacy Policy</a><a href="/en/terms.html">Terms and Conditions</a><a href="/en/imprint.html">Imprint</a><a href="/en/dpa.html">Data Processing Agreement</a><a href="/en/delete-account.html">Delete account and data</a><a href="/en/support.html">Help and contact</a><a href="https://dexware.app/en/kuendigen.html?app=spieldex">Cancel contracts here</a><a href="https://dexware.app/en/widerrufen.html?app=spieldex">Withdraw from contract</a></nav>
+    <nav class="langs" aria-label="Language"><a href="/" hreflang="de" lang="de">Deutsch</a><span lang="en" aria-current="page">English</span><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/" hreflang="pl" lang="pl">Polski</a><a href="/cs/" hreflang="cs" lang="cs">Čeština</a><a href="/hu/" hreflang="hu" lang="hu">Magyar</a><a href="/ro/" hreflang="ro" lang="ro">Română</a><a href="/bg/" hreflang="bg" lang="bg">Български</a><a href="/fi/" hreflang="fi" lang="fi">Suomi</a><a href="/sv/" hreflang="sv" lang="sv">Svenska</a><a href="/nb/" hreflang="nb" lang="nb">Norsk bokmål</a><a href="/da/" hreflang="da" lang="da">Dansk</a></nav>
+  </div></footer>
 </body>
 </html>
