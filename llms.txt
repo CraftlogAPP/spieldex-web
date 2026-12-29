@@ -1,6 +1,6 @@
 # SpielDex
 
-> SpielDex ist eine App von Dexware. Spielplatzprüfung per Software statt Klemmbrett: Routine-, operative und Hauptinspektion nach DIN EN 1176-7, Mängel mit Foto und Kontrollbuch als PDF. Android-App bei Google Play, am iPhone im Browser. Gratis: 1 Spielplatz in vollem Umfang; Pro 9,99 € im Monat oder 79,99 € im Jahr.
+> SpielDex ist eine App von Dexware. Spielplatzprüfung per Software statt Klemmbrett: Routine-, operative und Hauptinspektion nach DIN EN 1176-7, Mängel mit Foto und Kontrollbuch als PDF. Android-App bei Google Play, am iPhone im Browser. Gratis: 1 Spielplatz, Kontrollen unbegrenzt; Pro 9,99 € im Monat oder 79,99 € im Jahr.
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://spieldex.dexware.app/. Anbieter: Dexware (https://dexware.app/), Kontakt: support@dexware.app.
 
@@ -25,7 +25,7 @@ Für Bauhof, Hausmeisterdienst, GaLaBau, Kita-Träger und Wohnungswirtschaft.
 
 ## Preise
 
-- Gratis (für immer): 1 Spielplatz in vollem Umfang; Checkliste, GPS, Fotos, Mängel; PDF mit Wasserzeichen; Cloud-Sync auf allen Geräten
+- Gratis (für immer): 1 Spielplatz, Kontrollen unbegrenzt; Checkliste, GPS, Fotos, Mängel; PDF mit Wasserzeichen; Cloud-Sync auf allen Geräten
 - Pro: 9,99 € im Monat oder 79,99 € im Jahr. Enthält: Unbegrenzt Spielplätze; PDF ohne Wasserzeichen; Team mit bis zu 20 Mitarbeitern; Wöchentliche Erinnerung; Priorisierter Support
 - Stufen nach Teamgröße (ein Abo pro Betrieb, Mitarbeiter treten per Team-Code bei und brauchen kein eigenes Abo):
   - Pro (bis 20 Mitarbeiter): 9,99 € im Monat · 79,99 € im Jahr
